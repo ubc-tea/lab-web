@@ -15,6 +15,14 @@ export default function News(props) {
   const news = [
     {
       title:
+        "[12/2026] Eight papers were accepted at ICLR 2027.",
+    },
+    {
+      title:
+        "[09/2026] Five papers were accepted at NeurIPS 2026.",
+    },
+    {
+      title:
         "[04/2026] Four papers are accepted by ICML 2026.",
     },
     {
